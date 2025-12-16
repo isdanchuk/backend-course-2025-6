@@ -23,6 +23,14 @@ async function ensureCache() {
 
 const app = express();
 
+app.get("/RegisterForm.html", (req, res) => {
+  res.sendFile(path.join(__dirname, "RegisterForm.html"));
+});
+
+app.get("/SearchForm.html", (req, res) => {
+  res.sendFile(path.join(__dirname, "SearchForm.html"));
+});
+
 app.get("/", (req, res) => {
   res.status(200).type("text/plain").send("OK");
 });
